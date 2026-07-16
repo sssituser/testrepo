@@ -6,11 +6,22 @@
 
 
 
+<<<<<<< Updated upstream
+=======
+Story 1:
+
+
+
+def home(request):
+
+&#x20;   return render(request,'myapp/home.html')
+>>>>>>> Stashed changes
 
 
 
 
 
+<<<<<<< Updated upstream
 
 
 
@@ -51,4 +62,9 @@ class Register{
 
 
 
+=======
+def register(request):
+
+&#x09;return render(request,'myapp/register.html')
+>>>>>>> Stashed changes
 
